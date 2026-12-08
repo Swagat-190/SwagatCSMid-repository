@@ -1,0 +1,204 @@
+mosip:
+  realm_config:
+    realm: mosip
+    enabled: 'True'
+    accessCodeLifespan: 7200
+    accessCodeLifespanLogin: 1800
+    accessCodeLifespanUserAction: 300
+    accessTokenLifespan: 86400
+    accessTokenLifespanForImplicitFlow: 900
+    actionTokenGeneratedByAdminLifespan: 43200
+    actionTokenGeneratedByUserLifespan: 300
+    passwordPolicy: length(8)
+    resetPasswordAllowed: 'True'
+    bruteForceProtected: 'True'
+    permanentLockout: 'False'
+    maxFailureWaitSeconds: 900
+    minimumQuickLoginWaitSeconds: 60
+    waitIncrementSeconds: 300
+    quickLoginCheckMilliSeconds: 1000
+    maxDeltaTimeSeconds: 600
+    failureFactor: 5
+    browserSecurityHeaders:
+      contentSecurityPolicy: frame-src 'self' https://www.google.com; frame-ancestors
+        'self'; object-src 'none';
+  roles:
+  - Default
+  - ABIS_PARTNER
+  - SDK_PARTNER
+  - AUTH
+  - AUTH_PARTNER
+  - BIOMETRIC_READ
+  - CENTRAL_ADMIN
+  - CENTRAL_APPROVER
+  - CREATE_SHARE
+  - CREDENTIAL_ISSUANCE
+  - CREDENTIAL_PARTNER
+  - CREDENTIAL_REQUEST
+  - DATA_READ
+  - DEVICE_PROVIDER
+  - DIGITALCARD_ADMIN
+  - DOCUMENT_READ
+  - FTM_PROVIDER
+  - GLOBAL_ADMIN
+  - ID_AUTHENTICATION
+  - ID_REPOSITORY
+  - INDIVIDUAL
+  - KEY_MAKER
+  - MASTERDATA_ADMIN
+  - METADATA_READ
+  - MISP
+  - MISP_PARTNER
+  - offline_access
+  - ONLINE_VERIFICATION_PARTNER
+  - PARTNER
+  - PARTNER_ADMIN
+  - POLICYMANAGER
+  - PREREG
+  - PRE_REGISTRATION
+  - PRE_REGISTRATION_ADMIN
+  - PRINT_PARTNER
+  - PUBLISH_ACTIVATE_ID_ALL_INDIVIDUAL
+  - PUBLISH_ANONYMOUS_PROFILE_GENERAL
+  - PUBLISH_APIKEY_APPROVED_GENERAL
+  - PUBLISH_APIKEY_UPDATED_GENERAL
+  - PUBLISH_AUTHENTICATION_TRANSACTION_STATUS_GENERAL
+  - PUBLISH_AUTH_TYPE_STATUS_UPDATE_ACK_GENERAL
+  - PUBLISH_AUTH_TYPE_STATUS_UPDATE_ALL_INDIVIDUAL
+  - PUBLISH_CA_CERTIFICATE_UPLOADED_GENERAL
+  - PUBLISH_CREDENTIAL_ISSUED_ALL_INDIVIDUAL
+  - PUBLISH_CREDENTIAL_STATUS_UPDATE_GENERAL
+  - PUBLISH_DEACTIVATE_ID_ALL_INDIVIDUAL
+  - PUBLISH_IDA_FRAUD_ANALYTICS_GENERAL
+  - PUBLISH_IDENTITY_CREATED_GENERAL
+  - PUBLISH_IDENTITY_UPDATED_GENERAL
+  - PUBLISH_MASTERDATA_IDAUTHENTICATION_TEMPLATES_GENERAL
+  - PUBLISH_MASTERDATA_TITLES_GENERAL
+  - PUBLISH_MISP_LICENSE_GENERATED_GENERAL
+  - PUBLISH_MISP_LICENSE_UPDATED_GENERAL
+  - PUBLISH_MOSIP_HOTLIST_GENERAL
+  - PUBLISH_PARTNER_UPDATED_GENERAL
+  - PUBLISH_POLICY_UPDATED_GENERAL
+  - PUBLISH_REGISTRATION_PROCESSOR_WORKFLOW_COMPLETED_EVENT_GENERAL
+  - PUBLISH_REGISTRATION_PROCESSOR_WORKFLOW_PAUSED_FOR_ADDITIONAL_INFO_EVENT_GENERAL
+  - PUBLISH_REMOVE_ID_ALL_INDIVIDUAL
+  - PUBLISH_VID_CRED_STATUS_UPDATE_GENERAL
+  - REGISTRATION_ADMIN
+  - REGISTRATION_OFFICER
+  - REGISTRATION_OPERATOR
+  - REGISTRATION_PROCESSOR
+  - REGISTRATION_SUPERVISOR
+  - RESIDENT
+  - SUBSCRIBE_ACTIVATE_ID_INDIVIDUAL
+  - SUBSCRIBE_APIKEY_APPROVED_GENERAL
+  - SUBSCRIBE_APIKEY_UPDATED_GENERAL
+  - SUBSCRIBE_AUTH_TYPE_STATUS_UPDATE_ACK_GENERAL
+  - SUBSCRIBE_AUTH_TYPE_STATUS_UPDATE_INDIVIDUAL
+  - SUBSCRIBE_CA_CERTIFICATE_UPLOADED_GENERAL
+  - SUBSCRIBE_CREDENTIAL_ISSUED_INDIVIDUAL
+  - SUBSCRIBE_CREDENTIAL_STATUS_UPDATE_GENERAL
+  - SUBSCRIBE_DEACTIVATE_ID_INDIVIDUAL
+  - SUBSCRIBE_IDENTITY_CREATED_GENERAL
+  - SUBSCRIBE_IDENTITY_UPDATED_GENERAL
+  - SUBSCRIBE_MASTERDATA_IDAUTHENTICATION_TEMPLATES_GENERAL
+  - SUBSCRIBE_MASTERDATA_TITLES_GENERAL
+  - SUBSCRIBE_MISP_LICENSE_GENERATED_GENERAL
+  - SUBSCRIBE_MISP_LICENSE_UPDATED_GENERAL
+  - SUBSCRIBE_MOSIP_HOTLIST_GENERAL
+  - SUBSCRIBE_PARTNER_UPDATED_GENERAL
+  - SUBSCRIBE_POLICY_UPDATED_GENERAL
+  - SUBSCRIBE_REMOVE_ID_INDIVIDUAL
+  - SUBSCRIBE_VID_CRED_STATUS_UPDATE_GENERAL
+  - uma_authorization
+  - ZONAL_ADMIN
+  - ZONAL_APPROVER
+  - HOTLIST_ADMIN
+  - SUBSCRIBE_REGISTRATION_PROCESSOR_WORKFLOW_COMPLETED_EVENT_GENERAL
+  - SUBSCRIBE_REGISTRATION_PROCESSOR_WORKFLOW_PAUSED_FOR_ADDITIONAL_INFO_EVENT_GENERAL
+  - SUBSCRIBE_AUTHENTICATION_TRANSACTION_STATUS
+  - CARD_DISBURSEMENT_ADMIN
+  - PMS_ADMIN
+  - PMS_USER
+  - SUBSCRIBE_AUTHENTICATION_TRANSACTION_STATUS_GENERAL
+  - PUBLISH_OIDC_CLIENT_CREATED_GENERAL
+  - PUBLISH_OIDC_CLIENT_UPDATED_GENERAL
+  - SUBSCRIBE_OIDC_CLIENT_CREATED_GENERAL
+  - SUBSCRIBE_OIDC_CLIENT_UPDATED_GENERAL
+  - PUBLISH_AUTHENTICATION_ERRORS_GENERAL
+  - PUBLISH_REMOVE_ID_STATUS_GENERAL
+  - SUBSCRIBE_REMOVE_ID_STATUS_GENERAL
+  - ONLINE_REGISTRATION_CLIENT
+  client_scopes:
+  - name: add_oidc_client
+    description: Scope required to create OIDC client
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'false'
+      include.in.token.scope: 'true'
+  - name: update_oidc_client
+    description: ''
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'false'
+      include.in.token.scope: 'true'
+  - name: get_certificate
+    description: Scope required to create OIDC client
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'false'
+      include.in.token.scope: 'true'
+  - name: upload_certificate
+    description: ''
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'false'
+      include.in.token.scope: 'true'
+  - name: individual_id
+    description: Scope required to create resident client
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'true'
+      include.in.token.scope: 'true'
+  - name: ida_token
+    description: ''
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'true'
+      include.in.token.scope: 'true'
+  - name: send_binding_otp
+    description: Scope required to create mpartner-default-mobile client
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'false'
+      include.in.token.scope: 'true'
+  - name: wallet_binding
+    description: Scope required to create mpartner-default-mobile client
+    protocol: openid-connect
+    Include In Token Scope: true
+    attributes:
+      display.on.consent.screen: 'false'
+      include.in.token.scope: 'true'
+  clients:
+  - name: mosip-idrepo-client
+    mappers: []
+    saroles:
+    - PUBLISH_DEACTIVATE_ID_ALL_INDIVIDUAL
+    - SUBSCRIBE_VID_CRED_STATUS_UPDATE_GENERAL
+    - ID_REPOSITORY
+    - PUBLISH_ACTIVATE_ID_ALL_INDIVIDUAL
+    - offline_access
+    - PUBLISH_REMOVE_ID_ALL_INDIVIDUAL
+    - PUBLISH_AUTHENTICATION_TRANSACTION_STATUS_GENERAL
+    - uma_authorization
+    - PUBLISH_VID_CRED_STATUS_UPDATE_GENERAL
+    - PUBLISH_AUTH_TYPE_STATUS_UPDATE_ALL_INDIVIDUAL
+    - PUBLISH_IDENTITY_CREATED_GENERAL
+    - PUBLISH_IDENTITY_UPDATED_GENERAL
+    - SUBSCRIBE_REMOVE_ID_STATUS_GENERAL
